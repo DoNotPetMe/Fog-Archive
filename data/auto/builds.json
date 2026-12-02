@@ -1,6 +1,66 @@
 {
  "builds": [
   {
+   "title": "I Made DBD's Exit Gates Completely UNOPENABLE",
+   "role": "killer",
+   "killer": null,
+   "perks": [
+    "Kill Spree",
+    "Remember Me",
+    "No Way Out",
+    "Terminus"
+   ],
+   "categories": [
+    "creator"
+   ],
+   "tags": [],
+   "source": {
+    "name": "More Seine",
+    "url": "https://www.youtube.com/watch?v=ijnGbs5xPAM",
+    "date": "2026-12-01"
+   },
+   "video": {
+    "id": "ijnGbs5xPAM",
+    "title": "I Made DBD's Exit Gates Completely UNOPENABLE",
+    "channel": "More Seine"
+   },
+   "detection": {
+    "from": "description",
+    "videoTitle": "I Made DBD's Exit Gates Completely UNOPENABLE",
+    "found": "2026-12-02"
+   }
+  },
+  {
+   "title": "Using an UNDETECTABLE Build On ART! #dbdcreator",
+   "role": "killer",
+   "killer": null,
+   "perks": [
+    "Silent Shadow",
+    "Trail of Torment",
+    "Corrupt Intervention",
+    "Undone"
+   ],
+   "categories": [
+    "creator"
+   ],
+   "tags": [],
+   "source": {
+    "name": "chazz",
+    "url": "https://www.youtube.com/watch?v=ndBJgWr9sz8",
+    "date": "2026-12-01"
+   },
+   "video": {
+    "id": "ndBJgWr9sz8",
+    "title": "Using an UNDETECTABLE Build On ART! #dbdcreator",
+    "channel": "chazz"
+   },
+   "detection": {
+    "from": "description",
+    "videoTitle": "Using an UNDETECTABLE Build On ART! #dbdcreator",
+    "found": "2026-12-02"
+   }
+  },
+  {
    "title": "I Created The Terrifier's SCARIEST Haste Build",
    "role": "killer",
    "killer": "The Terrifier",
