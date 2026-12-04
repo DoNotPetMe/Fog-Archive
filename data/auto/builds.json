@@ -1,6 +1,36 @@
 {
  "builds": [
   {
+   "title": "This NEW Perk Interaction Makes Killer UNPLAYABLE",
+   "role": "survivor",
+   "killer": null,
+   "perks": [
+    "Best Gift Ever",
+    "Residual Manifest",
+    "Champion of Light",
+    "Troubleshooter"
+   ],
+   "categories": [
+    "creator"
+   ],
+   "tags": [],
+   "source": {
+    "name": "Seine",
+    "url": "https://www.youtube.com/watch?v=p0M-wE_-Dg0",
+    "date": "2026-12-04"
+   },
+   "video": {
+    "id": "p0M-wE_-Dg0",
+    "title": "This NEW Perk Interaction Makes Killer UNPLAYABLE",
+    "channel": "Seine"
+   },
+   "detection": {
+    "from": "description",
+    "videoTitle": "This NEW Perk Interaction Makes Killer UNPLAYABLE",
+    "found": "2026-12-04"
+   }
+  },
+  {
    "title": "I Made DBD's Exit Gates Completely UNOPENABLE",
    "role": "killer",
    "killer": null,
