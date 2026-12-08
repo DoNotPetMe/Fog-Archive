@@ -1,6 +1,36 @@
 {
  "builds": [
   {
+   "title": "This NEW Stealth Aura Reading Build Is TERRIFYING",
+   "role": "killer",
+   "killer": null,
+   "perks": [
+    "Laughingstock",
+    "Overwhelming Presence",
+    "Batteries Included",
+    "Lethal Pursuer"
+   ],
+   "categories": [
+    "creator"
+   ],
+   "tags": [],
+   "source": {
+    "name": "More Seine",
+    "url": "https://www.youtube.com/watch?v=XKsaROQOMv0",
+    "date": "2026-12-07"
+   },
+   "video": {
+    "id": "XKsaROQOMv0",
+    "title": "This NEW Stealth Aura Reading Build Is TERRIFYING",
+    "channel": "More Seine"
+   },
+   "detection": {
+    "from": "description",
+    "videoTitle": "This NEW Stealth Aura Reading Build Is TERRIFYING",
+    "found": "2026-12-08"
+   }
+  },
+  {
    "title": "This NEW Perk Interaction Makes Killer UNPLAYABLE",
    "role": "survivor",
    "killer": null,
