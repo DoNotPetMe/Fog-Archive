@@ -1,6 +1,126 @@
 {
  "builds": [
   {
+   "title": "Exploring DBD's Completely UNUSED Endgame Perks (GAME 1)",
+   "role": "killer",
+   "killer": null,
+   "perks": [
+    "Remember Me",
+    "No Way Out",
+    "None Are Free",
+    "Bitter Murmur"
+   ],
+   "categories": [
+    "creator"
+   ],
+   "tags": [],
+   "source": {
+    "name": "More Seine",
+    "url": "https://www.youtube.com/watch?v=S4BtI9hreo8",
+    "date": "2026-12-10"
+   },
+   "video": {
+    "id": "S4BtI9hreo8",
+    "title": "Exploring DBD's Completely UNUSED Endgame Perks",
+    "channel": "More Seine"
+   },
+   "detection": {
+    "from": "description",
+    "videoTitle": "Exploring DBD's Completely UNUSED Endgame Perks",
+    "found": "2026-12-10"
+   }
+  },
+  {
+   "title": "Exploring DBD's Completely UNUSED Endgame Perks (GAME 2)",
+   "role": "killer",
+   "killer": null,
+   "perks": [
+    "Remember Me",
+    "Batteries Included",
+    "Laughingstock",
+    "Hex: No One Escapes Death"
+   ],
+   "categories": [
+    "creator"
+   ],
+   "tags": [],
+   "source": {
+    "name": "More Seine",
+    "url": "https://www.youtube.com/watch?v=S4BtI9hreo8",
+    "date": "2026-12-10"
+   },
+   "video": {
+    "id": "S4BtI9hreo8",
+    "title": "Exploring DBD's Completely UNUSED Endgame Perks",
+    "channel": "More Seine"
+   },
+   "detection": {
+    "from": "description",
+    "videoTitle": "Exploring DBD's Completely UNUSED Endgame Perks",
+    "found": "2026-12-10"
+   }
+  },
+  {
+   "title": "Exploring DBD's Completely UNUSED Endgame Perks (GAME 3)",
+   "role": "killer",
+   "killer": null,
+   "perks": [
+    "Remember Me",
+    "Rancor",
+    "Game Afoot",
+    "Kill Spree"
+   ],
+   "categories": [
+    "creator"
+   ],
+   "tags": [],
+   "source": {
+    "name": "More Seine",
+    "url": "https://www.youtube.com/watch?v=S4BtI9hreo8",
+    "date": "2026-12-10"
+   },
+   "video": {
+    "id": "S4BtI9hreo8",
+    "title": "Exploring DBD's Completely UNUSED Endgame Perks",
+    "channel": "More Seine"
+   },
+   "detection": {
+    "from": "description",
+    "videoTitle": "Exploring DBD's Completely UNUSED Endgame Perks",
+    "found": "2026-12-10"
+   }
+  },
+  {
+   "title": "Exploring DBD's Completely UNUSED Endgame Perks (GAME 4)",
+   "role": "killer",
+   "killer": null,
+   "perks": [
+    "Remember Me",
+    "No Way Out",
+    "Haywire",
+    "Silent Shadow"
+   ],
+   "categories": [
+    "creator"
+   ],
+   "tags": [],
+   "source": {
+    "name": "More Seine",
+    "url": "https://www.youtube.com/watch?v=S4BtI9hreo8",
+    "date": "2026-12-10"
+   },
+   "video": {
+    "id": "S4BtI9hreo8",
+    "title": "Exploring DBD's Completely UNUSED Endgame Perks",
+    "channel": "More Seine"
+   },
+   "detection": {
+    "from": "description",
+    "videoTitle": "Exploring DBD's Completely UNUSED Endgame Perks",
+    "found": "2026-12-10"
+   }
+  },
+  {
    "title": "This NEW Stealth Aura Reading Build Is TERRIFYING",
    "role": "killer",
    "killer": null,
