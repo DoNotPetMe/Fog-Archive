@@ -1,6 +1,156 @@
 {
  "builds": [
   {
+   "title": "'Lilith' Artist",
+   "role": "killer",
+   "killer": "The Artist",
+   "perks": [
+    "Lay Waste",
+    "Hex: The Third Seal",
+    "Hex: Undying",
+    "Discordance"
+   ],
+   "categories": [
+    "creator"
+   ],
+   "tags": [],
+   "source": {
+    "name": "More Seine",
+    "url": "https://www.youtube.com/watch?v=yAxoRB4T_x8",
+    "date": "2026-12-14"
+   },
+   "video": {
+    "id": "yAxoRB4T_x8",
+    "title": "Why Are These DBD Killer Skins So EXPENSIVE?",
+    "channel": "More Seine"
+   },
+   "detection": {
+    "from": "description",
+    "videoTitle": "Why Are These DBD Killer Skins So EXPENSIVE?",
+    "found": "2026-12-15"
+   }
+  },
+  {
+   "title": "Ultimate Houndmaster",
+   "role": "killer",
+   "killer": "The Houndmaster",
+   "perks": [
+    "Machine Learning",
+    "Help Wanted",
+    "Hex: Nothing But Misery",
+    "Deadlock"
+   ],
+   "categories": [
+    "creator"
+   ],
+   "tags": [],
+   "source": {
+    "name": "More Seine",
+    "url": "https://www.youtube.com/watch?v=yAxoRB4T_x8",
+    "date": "2026-12-14"
+   },
+   "video": {
+    "id": "yAxoRB4T_x8",
+    "title": "Why Are These DBD Killer Skins So EXPENSIVE?",
+    "channel": "More Seine"
+   },
+   "detection": {
+    "from": "description",
+    "videoTitle": "Why Are These DBD Killer Skins So EXPENSIVE?",
+    "found": "2026-12-15"
+   }
+  },
+  {
+   "title": "'Were-Elk' Huntress",
+   "role": "killer",
+   "killer": "The Huntress",
+   "perks": [
+    "Predator",
+    "Lethal Pursuer",
+    "Celestial Witness",
+    "Nemesis"
+   ],
+   "categories": [
+    "creator"
+   ],
+   "tags": [],
+   "source": {
+    "name": "More Seine",
+    "url": "https://www.youtube.com/watch?v=yAxoRB4T_x8",
+    "date": "2026-12-14"
+   },
+   "video": {
+    "id": "yAxoRB4T_x8",
+    "title": "Why Are These DBD Killer Skins So EXPENSIVE?",
+    "channel": "More Seine"
+   },
+   "detection": {
+    "from": "description",
+    "videoTitle": "Why Are These DBD Killer Skins So EXPENSIVE?",
+    "found": "2026-12-15"
+   }
+  },
+  {
+   "title": "'Murderous Grizzly' Oni",
+   "role": "killer",
+   "killer": "The Oni",
+   "perks": [
+    "Spies from the Shadows",
+    "Hex: Plaything",
+    "Languid Touch",
+    "Bamboozle"
+   ],
+   "categories": [
+    "creator"
+   ],
+   "tags": [],
+   "source": {
+    "name": "More Seine",
+    "url": "https://www.youtube.com/watch?v=yAxoRB4T_x8",
+    "date": "2026-12-14"
+   },
+   "video": {
+    "id": "yAxoRB4T_x8",
+    "title": "Why Are These DBD Killer Skins So EXPENSIVE?",
+    "channel": "More Seine"
+   },
+   "detection": {
+    "from": "description",
+    "videoTitle": "Why Are These DBD Killer Skins So EXPENSIVE?",
+    "found": "2026-12-15"
+   }
+  },
+  {
+   "title": "'MiNA' Trickster",
+   "role": "killer",
+   "killer": "The Trickster",
+   "perks": [
+    "Unforeseen",
+    "No Way Out",
+    "Lay Waste",
+    "Dead Man’s Switch"
+   ],
+   "categories": [
+    "creator"
+   ],
+   "tags": [],
+   "source": {
+    "name": "More Seine",
+    "url": "https://www.youtube.com/watch?v=yAxoRB4T_x8",
+    "date": "2026-12-14"
+   },
+   "video": {
+    "id": "yAxoRB4T_x8",
+    "title": "Why Are These DBD Killer Skins So EXPENSIVE?",
+    "channel": "More Seine"
+   },
+   "detection": {
+    "from": "description",
+    "videoTitle": "Why Are These DBD Killer Skins So EXPENSIVE?",
+    "found": "2026-12-15"
+   }
+  },
+  {
    "title": "Exploring DBD's Completely UNUSED Endgame Perks (GAME 1)",
    "role": "killer",
    "killer": null,
