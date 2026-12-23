@@ -1,6 +1,126 @@
 {
  "builds": [
   {
+   "title": "Acidic Blood Xenomorph",
+   "role": "killer",
+   "killer": "The Xenomorph",
+   "perks": [
+    "Spirit Fury",
+    "Enduring",
+    "Brutal Strength",
+    "THWACK!"
+   ],
+   "categories": [
+    "creator"
+   ],
+   "tags": [],
+   "source": {
+    "name": "More Seine",
+    "url": "https://www.youtube.com/watch?v=6udoIuIHnlA",
+    "date": "2026-12-23"
+   },
+   "video": {
+    "id": "6udoIuIHnlA",
+    "title": "Abusing DBD's DEADLIEST Killer Builds of 2026",
+    "channel": "More Seine"
+   },
+   "detection": {
+    "from": "description",
+    "videoTitle": "Abusing DBD's DEADLIEST Killer Builds of 2026",
+    "found": "2026-12-23"
+   }
+  },
+  {
+   "title": "Snowball Nemesis",
+   "role": "killer",
+   "killer": "The Nemesis",
+   "perks": [
+    "Machine Learning",
+    "Help Wanted",
+    "Batteries Included",
+    "Forced Hesitation"
+   ],
+   "categories": [
+    "creator"
+   ],
+   "tags": [],
+   "source": {
+    "name": "More Seine",
+    "url": "https://www.youtube.com/watch?v=6udoIuIHnlA",
+    "date": "2026-12-23"
+   },
+   "video": {
+    "id": "6udoIuIHnlA",
+    "title": "Abusing DBD's DEADLIEST Killer Builds of 2026",
+    "channel": "More Seine"
+   },
+   "detection": {
+    "from": "description",
+    "videoTitle": "Abusing DBD's DEADLIEST Killer Builds of 2026",
+    "found": "2026-12-23"
+   }
+  },
+  {
+   "title": "Exposed Dredge",
+   "role": "killer",
+   "killer": "The Dredge",
+   "perks": [
+    "Hex: Devour Hope",
+    "Hex: Undying",
+    "Make your Choice",
+    "Friends ‘Til the End"
+   ],
+   "categories": [
+    "creator"
+   ],
+   "tags": [],
+   "source": {
+    "name": "More Seine",
+    "url": "https://www.youtube.com/watch?v=6udoIuIHnlA",
+    "date": "2026-12-23"
+   },
+   "video": {
+    "id": "6udoIuIHnlA",
+    "title": "Abusing DBD's DEADLIEST Killer Builds of 2026",
+    "channel": "More Seine"
+   },
+   "detection": {
+    "from": "description",
+    "videoTitle": "Abusing DBD's DEADLIEST Killer Builds of 2026",
+    "found": "2026-12-23"
+   }
+  },
+  {
+   "title": "Pallet Shredder Animatronic",
+   "role": "killer",
+   "killer": "The Animatronic",
+   "perks": [
+    "Fire Up",
+    "Rampage",
+    "Enduring",
+    "Game Afoot"
+   ],
+   "categories": [
+    "creator"
+   ],
+   "tags": [],
+   "source": {
+    "name": "More Seine",
+    "url": "https://www.youtube.com/watch?v=6udoIuIHnlA",
+    "date": "2026-12-23"
+   },
+   "video": {
+    "id": "6udoIuIHnlA",
+    "title": "Abusing DBD's DEADLIEST Killer Builds of 2026",
+    "channel": "More Seine"
+   },
+   "detection": {
+    "from": "description",
+    "videoTitle": "Abusing DBD's DEADLIEST Killer Builds of 2026",
+    "found": "2026-12-23"
+   }
+  },
+  {
    "title": "'Lilith' Artist",
    "role": "killer",
    "killer": "The Artist",
