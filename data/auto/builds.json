@@ -1,6 +1,96 @@
 {
  "builds": [
   {
+   "title": "Why Playing Survivor in 2026 Feels EFFORTLESS (GAME 1)",
+   "role": "survivor",
+   "killer": null,
+   "perks": [
+    "Resilience",
+    "Dark Sense",
+    "Decisive Strike",
+    "Lithe"
+   ],
+   "categories": [
+    "creator"
+   ],
+   "tags": [],
+   "source": {
+    "name": "Seine",
+    "url": "https://www.youtube.com/watch?v=V_4g7XfpcLE",
+    "date": "2026-12-24"
+   },
+   "video": {
+    "id": "V_4g7XfpcLE",
+    "title": "Why Playing Survivor in 2026 Feels EFFORTLESS",
+    "channel": "Seine"
+   },
+   "detection": {
+    "from": "description",
+    "videoTitle": "Why Playing Survivor in 2026 Feels EFFORTLESS",
+    "found": "2026-12-24"
+   }
+  },
+  {
+   "title": "Why Playing Survivor in 2026 Feels EFFORTLESS (GAME 2)",
+   "role": "survivor",
+   "killer": null,
+   "perks": [
+    "Premonition",
+    "Resilience",
+    "Prove Thyself",
+    "Deja Vu"
+   ],
+   "categories": [
+    "creator"
+   ],
+   "tags": [],
+   "source": {
+    "name": "Seine",
+    "url": "https://www.youtube.com/watch?v=V_4g7XfpcLE",
+    "date": "2026-12-24"
+   },
+   "video": {
+    "id": "V_4g7XfpcLE",
+    "title": "Why Playing Survivor in 2026 Feels EFFORTLESS",
+    "channel": "Seine"
+   },
+   "detection": {
+    "from": "description",
+    "videoTitle": "Why Playing Survivor in 2026 Feels EFFORTLESS",
+    "found": "2026-12-24"
+   }
+  },
+  {
+   "title": "Why Playing Survivor in 2026 Feels EFFORTLESS (GAME 3)",
+   "role": "survivor",
+   "killer": null,
+   "perks": [
+    "Left Behind",
+    "Spine Chill",
+    "Sole Survivor",
+    "Balanced Landing"
+   ],
+   "categories": [
+    "creator"
+   ],
+   "tags": [],
+   "source": {
+    "name": "Seine",
+    "url": "https://www.youtube.com/watch?v=V_4g7XfpcLE",
+    "date": "2026-12-24"
+   },
+   "video": {
+    "id": "V_4g7XfpcLE",
+    "title": "Why Playing Survivor in 2026 Feels EFFORTLESS",
+    "channel": "Seine"
+   },
+   "detection": {
+    "from": "description",
+    "videoTitle": "Why Playing Survivor in 2026 Feels EFFORTLESS",
+    "found": "2026-12-24"
+   }
+  },
+  {
    "title": "Acidic Blood Xenomorph",
    "role": "killer",
    "killer": "The Xenomorph",
