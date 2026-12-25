@@ -1,6 +1,36 @@
 {
  "builds": [
   {
+   "title": "Insane Level Judgment Gameplay",
+   "role": "killer",
+   "killer": "The Judgment",
+   "perks": [
+    "Deerstalker",
+    "A Nurse's Calling",
+    "Lethal Pursuer",
+    "Gearhead"
+   ],
+   "categories": [
+    "creator"
+   ],
+   "tags": [],
+   "source": {
+    "name": "Final Chase",
+    "url": "https://www.youtube.com/watch?v=CoPJBMp3668",
+    "date": "2026-12-25"
+   },
+   "video": {
+    "id": "CoPJBMp3668",
+    "title": "Insane Level Judgment Gameplay | Dead by Daylight (No Commentary)",
+    "channel": "Final Chase"
+   },
+   "detection": {
+    "from": "description",
+    "videoTitle": "Insane Level Judgment Gameplay | Dead by Daylight (No Commentary)",
+    "found": "2026-12-25"
+   }
+  },
+  {
    "title": "Why Playing Survivor in 2026 Feels EFFORTLESS (GAME 1)",
    "role": "survivor",
    "killer": null,
