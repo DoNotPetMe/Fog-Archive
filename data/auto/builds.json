@@ -1,6 +1,96 @@
 {
  "builds": [
   {
+   "title": "Insane Level Jason Gameplay",
+   "role": "killer",
+   "killer": null,
+   "perks": [
+    "Scourge Hook: Floods of Rage",
+    "Scourge Hook: Gift of Pain",
+    "Scourge Hook: Monstrous Shrine",
+    "Scourge Hook: Pain Resonance"
+   ],
+   "categories": [
+    "creator"
+   ],
+   "tags": [],
+   "source": {
+    "name": "Final Chase",
+    "url": "https://www.youtube.com/watch?v=DDuulkN-ZLo",
+    "date": "2026-12-26"
+   },
+   "video": {
+    "id": "DDuulkN-ZLo",
+    "title": "Insane Level Jason Gameplay | Dead by Daylight (No Commentary)",
+    "channel": "Final Chase"
+   },
+   "detection": {
+    "from": "description",
+    "videoTitle": "Insane Level Jason Gameplay | Dead by Daylight (No Commentary)",
+    "found": "2026-12-26"
+   }
+  },
+  {
+   "title": "Does This Perk Make SpringTrap S tier in 2026?",
+   "role": "killer",
+   "killer": null,
+   "perks": [
+    "I'm All Ears",
+    "Nowhere to Hide",
+    "Undone",
+    "Corrupt Intervention"
+   ],
+   "categories": [
+    "creator"
+   ],
+   "tags": [],
+   "source": {
+    "name": "chazz",
+    "url": "https://www.youtube.com/watch?v=P2T_mBlYqqM",
+    "date": "2026-12-26"
+   },
+   "video": {
+    "id": "P2T_mBlYqqM",
+    "title": "Does This Perk Make SpringTrap S tier in 2026?",
+    "channel": "chazz"
+   },
+   "detection": {
+    "from": "description",
+    "videoTitle": "Does This Perk Make SpringTrap S tier in 2026?",
+    "found": "2026-12-26"
+   }
+  },
+  {
+   "title": "Does This Perk Make SpringTrap S tier in 2026?",
+   "role": "killer",
+   "killer": null,
+   "perks": [
+    "I'm All Ears",
+    "Nowhere to Hide",
+    "Undone",
+    "Scourge Hook: Pain Resonance"
+   ],
+   "categories": [
+    "creator"
+   ],
+   "tags": [],
+   "source": {
+    "name": "chazz",
+    "url": "https://www.youtube.com/watch?v=P2T_mBlYqqM",
+    "date": "2026-12-26"
+   },
+   "video": {
+    "id": "P2T_mBlYqqM",
+    "title": "Does This Perk Make SpringTrap S tier in 2026?",
+    "channel": "chazz"
+   },
+   "detection": {
+    "from": "description",
+    "videoTitle": "Does This Perk Make SpringTrap S tier in 2026?",
+    "found": "2026-12-26"
+   }
+  },
+  {
    "title": "Insane Level Judgment Gameplay",
    "role": "killer",
    "killer": "The Judgment",
