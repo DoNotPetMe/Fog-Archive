@@ -1,6 +1,36 @@
 {
  "builds": [
   {
+   "title": "High Level Springtrap (William Afton) Gameplay",
+   "role": "killer",
+   "killer": null,
+   "perks": [
+    "Pop Goes the Weasel",
+    "Eruption",
+    "Mindbreaker",
+    "Nowhere to Hide"
+   ],
+   "categories": [
+    "creator"
+   ],
+   "tags": [],
+   "source": {
+    "name": "Final Chase",
+    "url": "https://www.youtube.com/watch?v=yqjvRjwC7ek",
+    "date": "2026-12-29"
+   },
+   "video": {
+    "id": "yqjvRjwC7ek",
+    "title": "High Level Springtrap (William Afton) Gameplay | Dead by Daylight (No Commentary)",
+    "channel": "Final Chase"
+   },
+   "detection": {
+    "from": "description",
+    "videoTitle": "High Level Springtrap (William Afton) Gameplay | Dead by Daylight (No Commentary)",
+    "found": "2026-12-29"
+   }
+  },
+  {
    "title": "Insane Level Jason Gameplay",
    "role": "killer",
    "killer": null,
