@@ -31,6 +31,96 @@
    }
   },
   {
+   "title": "Solo Queue Survivor Is ACTUALLY Becoming Playable (GAME 1)",
+   "role": "survivor",
+   "killer": null,
+   "perks": [
+    "Dark Sense",
+    "Sole Survivor",
+    "Deliverance",
+    "Prove Thyself"
+   ],
+   "categories": [
+    "creator"
+   ],
+   "tags": [],
+   "source": {
+    "name": "Seine",
+    "url": "https://www.youtube.com/watch?v=UThKtU1PI-c",
+    "date": "2026-12-29"
+   },
+   "video": {
+    "id": "UThKtU1PI-c",
+    "title": "Solo Queue Survivor Is ACTUALLY Becoming Playable",
+    "channel": "Seine"
+   },
+   "detection": {
+    "from": "description",
+    "videoTitle": "Solo Queue Survivor Is ACTUALLY Becoming Playable",
+    "found": "2026-12-29"
+   }
+  },
+  {
+   "title": "Solo Queue Survivor Is ACTUALLY Becoming Playable (GAME 2)",
+   "role": "survivor",
+   "killer": null,
+   "perks": [
+    "Dark Sense",
+    "Sole Survivor",
+    "Bond",
+    "Better Than New"
+   ],
+   "categories": [
+    "creator"
+   ],
+   "tags": [],
+   "source": {
+    "name": "Seine",
+    "url": "https://www.youtube.com/watch?v=UThKtU1PI-c",
+    "date": "2026-12-29"
+   },
+   "video": {
+    "id": "UThKtU1PI-c",
+    "title": "Solo Queue Survivor Is ACTUALLY Becoming Playable",
+    "channel": "Seine"
+   },
+   "detection": {
+    "from": "description",
+    "videoTitle": "Solo Queue Survivor Is ACTUALLY Becoming Playable",
+    "found": "2026-12-29"
+   }
+  },
+  {
+   "title": "Solo Queue Survivor Is ACTUALLY Becoming Playable (GAME 3)",
+   "role": "survivor",
+   "killer": null,
+   "perks": [
+    "Dark Sense",
+    "Sole Survivor",
+    "Spine Chill",
+    "Prove Thyself"
+   ],
+   "categories": [
+    "creator"
+   ],
+   "tags": [],
+   "source": {
+    "name": "Seine",
+    "url": "https://www.youtube.com/watch?v=UThKtU1PI-c",
+    "date": "2026-12-29"
+   },
+   "video": {
+    "id": "UThKtU1PI-c",
+    "title": "Solo Queue Survivor Is ACTUALLY Becoming Playable",
+    "channel": "Seine"
+   },
+   "detection": {
+    "from": "description",
+    "videoTitle": "Solo Queue Survivor Is ACTUALLY Becoming Playable",
+    "found": "2026-12-29"
+   }
+  },
+  {
    "title": "Insane Level Jason Gameplay",
    "role": "killer",
    "killer": null,
