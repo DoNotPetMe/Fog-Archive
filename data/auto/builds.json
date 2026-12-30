@@ -1,6 +1,36 @@
 {
  "builds": [
   {
+   "title": "High Level Art the Clown Gameplay",
+   "role": "killer",
+   "killer": "The Clown",
+   "perks": [
+    "Scourge Hook: Pain Resonance",
+    "Barbecue & Chili",
+    "Corrupt Intervention",
+    "Scourge Hook: Monstrous Shrine"
+   ],
+   "categories": [
+    "creator"
+   ],
+   "tags": [],
+   "source": {
+    "name": "Final Chase",
+    "url": "https://www.youtube.com/watch?v=7k724hAfJio",
+    "date": "2026-12-30"
+   },
+   "video": {
+    "id": "7k724hAfJio",
+    "title": "High Level Art the Clown Gameplay | Dead by Daylight (No Commentary)",
+    "channel": "Final Chase"
+   },
+   "detection": {
+    "from": "description",
+    "videoTitle": "High Level Art the Clown Gameplay | Dead by Daylight (No Commentary)",
+    "found": "2026-12-30"
+   }
+  },
+  {
    "title": "High Level Springtrap (William Afton) Gameplay",
    "role": "killer",
    "killer": null,
