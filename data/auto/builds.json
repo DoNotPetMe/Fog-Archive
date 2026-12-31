@@ -1,6 +1,36 @@
 {
  "builds": [
   {
+   "title": "High Level Stealth Pyramid Head Gameplay",
+   "role": "killer",
+   "killer": null,
+   "perks": [
+    "A Nurse's Calling",
+    "Eruption",
+    "Trail of Torment",
+    "I'm All Ears"
+   ],
+   "categories": [
+    "creator"
+   ],
+   "tags": [],
+   "source": {
+    "name": "Final Chase",
+    "url": "https://www.youtube.com/watch?v=cEOGSSmeUZE",
+    "date": "2026-12-31"
+   },
+   "video": {
+    "id": "cEOGSSmeUZE",
+    "title": "High Level Stealth Pyramid Head Gameplay | Dead by Daylight (No Commentary)",
+    "channel": "Final Chase"
+   },
+   "detection": {
+    "from": "description",
+    "videoTitle": "High Level Stealth Pyramid Head Gameplay | Dead by Daylight (No Commentary)",
+    "found": "2026-12-31"
+   }
+  },
+  {
    "title": "High Level Art the Clown Gameplay",
    "role": "killer",
    "killer": "The Clown",
