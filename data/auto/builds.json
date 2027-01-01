@@ -1,6 +1,36 @@
 {
  "builds": [
   {
+   "title": "This is The *MOST SLEPT* Perk in 2027!",
+   "role": "survivor",
+   "killer": null,
+   "perks": [
+    "Salvation's Cry",
+    "We're Gonna Live Forever",
+    "Flow State",
+    "A Place For Us"
+   ],
+   "categories": [
+    "creator"
+   ],
+   "tags": [],
+   "source": {
+    "name": "chazz",
+    "url": "https://www.youtube.com/watch?v=jx9ck1gy1BI",
+    "date": "2027-01-01"
+   },
+   "video": {
+    "id": "jx9ck1gy1BI",
+    "title": "This is The *MOST SLEPT* Perk in 2027!",
+    "channel": "chazz"
+   },
+   "detection": {
+    "from": "description",
+    "videoTitle": "This is The *MOST SLEPT* Perk in 2027!",
+    "found": "2027-01-01"
+   }
+  },
+  {
    "title": "High Level Stealth Pyramid Head Gameplay",
    "role": "killer",
    "killer": null,
