@@ -1,6 +1,36 @@
 {
  "builds": [
   {
+   "title": "Insane Level Dracula Gameplay",
+   "role": "killer",
+   "killer": null,
+   "perks": [
+    "Scourge Hook: Monstrous Shrine",
+    "Friends ‘Til the End",
+    "Scourge Hook: Pain Resonance",
+    "Scourge Hook: Jagged Compass"
+   ],
+   "categories": [
+    "creator"
+   ],
+   "tags": [],
+   "source": {
+    "name": "Final Chase",
+    "url": "https://www.youtube.com/watch?v=WjNGXzSZ-Ow",
+    "date": "2027-01-02"
+   },
+   "video": {
+    "id": "WjNGXzSZ-Ow",
+    "title": "Insane Level Dracula Gameplay | Dead by Daylight (No Commentary)",
+    "channel": "Final Chase"
+   },
+   "detection": {
+    "from": "description",
+    "videoTitle": "Insane Level Dracula Gameplay | Dead by Daylight (No Commentary)",
+    "found": "2027-01-02"
+   }
+  },
+  {
    "title": "This is The *MOST SLEPT* Perk in 2027!",
    "role": "survivor",
    "killer": null,
